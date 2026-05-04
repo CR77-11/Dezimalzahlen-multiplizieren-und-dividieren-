@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dezimalzahlen: Multiplizieren & Dividieren</title>
+  <style>
+    :root{--bg:#f7f7fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--accent:#2563eb;--ok:#15803d;--bad:#b91c1c;--soft:#e0e7ff;--line:#e5e7eb}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    header{background:linear-gradient(135deg,#1d4ed8,#7c3aed);color:white;padding:28px 18px;text-align:center}
+    header h1{margin:0;font-size:clamp(1.7rem,4vw,3rem)} header p{margin:8px auto 0;max-width:800px;opacity:.94}
+    nav{position:sticky;top:0;background:#ffffffd9;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10;display:flex;gap:8px;overflow:auto;padding:10px}
+    nav button{border:0;border-radius:999px;padding:10px 14px;background:#eef2ff;color:#1e3a8a;font-weight:700;cursor:pointer;white-space:nowrap}
+    nav button.active{background:var(--accent);color:white}
+    main{max-width:1100px;margin:22px auto;padding:0 16px 60px}.section{display:none}.section.active{display:block}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 8px 24px #00000009}.card h3{margin-top:0}.pill{display:inline-block;background:var(--soft);color:#3730a3;border-radius:999px;padding:3px 9px;font-size:.85rem;font-weight:700}.rule{border-left:5px solid var(--accent);padding:12px 14px;background:#eff6ff;border-radius:12px;margin:12px 0}.example{background:#f9fafb;border:1px dashed #cbd5e1;border-radius:12px;padding:12px;margin:10px 0}code{background:#f3f4f6;border-radius:6px;padding:2px 5px}.task{display:grid;grid-template-columns:1fr minmax(120px,190px) auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.task:last-child{border-bottom:0}input{padding:10px;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem}button.primary{background:var(--accent);color:white;border:0;border-radius:10px;padding:10px 13px;font-weight:800;cursor:pointer}button.secondary{background:#f3f4f6;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 13px;font-weight:700;cursor:pointer}.feedback{font-weight:800}.ok{color:var(--ok)}.bad{color:var(--bad)}.small{color:var(--muted);font-size:.94rem}.testline{padding:10px 0;border-bottom:1px solid var(--line)}.solution{display:none;margin-top:8px;color:#374151;background:#f9fafb;border-radius:10px;padding:10px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.score{font-size:1.1rem;font-weight:900}.print-only{display:none}@media print{nav,.toolbar,button,input,.feedback{display:none!important}.section{display:block!important;page-break-after:always}.card{box-shadow:none}.solution{display:block}.print-only{display:block}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dezimalzahlen multiplizieren & dividieren</h1>
+    <p>Lern-App mit Theorie, Beispielen, interaktiven Übungen, Textaufgaben und Beispiel-Klassenarbeiten.</p>
+  </header>
+  <nav id="tabs">
+    <button data-tab="theorie" class="active">Theorie</button><button data-tab="uebungen">Übungen</button><button data-tab="textaufgaben">Textaufgaben</button><button data-tab="tests">Klassenarbeiten</button><button data-tab="generator">Aufgabengenerator</button>
+  </nav>
+  <main>
+    <section id="theorie" class="section active">
+      <div class="grid">
+        <article class="card"><span class="pill">Multiplikation</span><h3>Dezimalzahlen multiplizieren</h3><div class="rule"><b>Regel:</b> Multipliziere zuerst ohne Komma. Danach setzt du das Komma so, dass das Ergebnis so viele Nachkommastellen hat wie beide Faktoren zusammen.</div><div class="example"><b>Beispiel:</b><br>2,4 · 1,3 → 24 · 13 = 312<br>1 + 1 Nachkommastelle = 2 Nachkommastellen<br><b>Ergebnis: 3,12</b></div><p>Bei Multiplikation mit 10, 100, 1000 wandert das Komma nach rechts.</p><p><code>3,47 · 100 = 347</code></p></article>
+        <article class="card"><span class="pill">Division</span><h3>Dezimalzahlen dividieren</h3><div class="rule"><b>Regel:</b> Hat der Divisor ein Komma, verschiebe bei Dividend und Divisor das Komma gleich weit nach rechts, bis der Divisor eine natürliche Zahl ist.</div><div class="example"><b>Beispiel:</b><br>4,8 : 0,6 → beide Kommas um 1 Stelle nach rechts<br>48 : 6 = <b>8</b></div><p>Bei Division durch 10, 100, 1000 wandert das Komma nach links.</p><p><code>82,5 : 10 = 8,25</code></p></article>
+        <article class="card"><span class="pill">Strategie</span><h3>Typische Fehler vermeiden</h3><ul><li>Beim Multiplizieren die Nachkommastellen beider Zahlen zählen.</li><li>Beim Dividieren zuerst den Divisor kommalos machen.</li><li>Nullen am Ende dürfen gestrichen werden: 5,20 = 5,2.</li><li>Mit Überschlag prüfen: 2,9 · 4,1 liegt ungefähr bei 12.</li></ul></article>
+      </div>
+    </section>
+
+    <section id="uebungen" class="section"><div class="card"><h2>Interaktive Übungen</h2><p class="small">Gib Dezimalzahlen mit Komma oder Punkt ein.</p><div id="practice"></div><div class="toolbar"><button class="primary" onclick="checkPractice()">Überprüfen</button><button class="secondary" onclick="resetPractice()">Zurücksetzen</button><span id="practiceScore" class="score"></span></div></div></section>
+
+    <section id="textaufgaben" class="section"><div class="card"><h2>Textaufgaben</h2><p>Löse die Aufgaben schriftlich. Klicke auf „Lösung anzeigen“, wenn du kontrollieren möchtest.</p><div id="wordProblems"></div></div></section>
+
+    <section id="tests" class="section"><div class="grid"><article class="card"><h2>Beispiel-Klassenarbeit A</h2><p class="small">Dauer: 45 Minuten · Hilfsmittel: Lineal, Stift · Punkte: 30</p><div id="testA"></div></article><article class="card"><h2>Beispiel-Klassenarbeit B</h2><p class="small">Dauer: 45 Minuten · etwas schwerer · Punkte: 30</p><div id="testB"></div></article></div><div class="toolbar"><button class="primary" onclick="window.print()">Drucken / als PDF speichern</button><button class="secondary" onclick="toggleAllSolutions()">Alle Lösungen ein-/ausblenden</button></div></section>
+
+    <section id="generator" class="section"><div class="card"><h2>Aufgabengenerator</h2><p>Erzeuge neue Aufgaben zum Üben.</p><div class="toolbar"><button class="primary" onclick="generateTasks('mul')">Multiplikation</button><button class="primary" onclick="generateTasks('div')">Division</button><button class="secondary" onclick="generateTasks('mix')">Gemischt</button></div><div id="generated"></div></div></section>
+  </main>
+<script>
+const practiceTasks=[['3,2 · 4','12,8'],['1,5 · 0,6','0,9'],['2,75 · 10','27,5'],['8,4 : 2','4,2'],['7,2 : 0,9','8'],['45,6 : 100','0,456'],['0,25 · 0,4','0,1'],['12,5 : 0,5','25'],['6,03 · 3','18,09'],['0,84 : 0,07','12']];
+function norm(v){return String(v).trim().replace(',','.').replace(/\s/g,'')}function eq(a,b){return Math.abs(Number(norm(a))-Number(norm(b)))<1e-9}
+function renderPractice(){practice.innerHTML=practiceTasks.map((t,i)=>`<div class="task"><b>${i+1}. ${t[0]} =</b><input id="p${i}" placeholder="Antwort"><span id="f${i}" class="feedback"></span></div>`).join('')}
+function checkPractice(){let s=0;practiceTasks.forEach((t,i)=>{let good=eq(document.getElementById('p'+i).value,t[1]);if(good)s++;document.getElementById('f'+i).innerHTML=good?'<span class="ok">✓ richtig</span>':`<span class="bad">✗ ${t[1]}</span>`});practiceScore.textContent=`${s} von ${practiceTasks.length} richtig`}
+function resetPractice(){renderPractice();practiceScore.textContent=''}
+const words=[['Ein Apfel kostet 0,45 €. Wie viel kosten 8 Äpfel?','0,45 · 8 = 3,60 €.'],['Ein 2,4 m langes Band wird in 0,6 m lange Stücke geteilt. Wie viele Stücke entstehen?','2,4 : 0,6 = 4 Stücke.'],['Ein Auto verbraucht 5,8 l pro 100 km. Wie viel verbraucht es auf 3,5 solcher Strecken?','5,8 · 3,5 = 20,3 l.'],['6 Freunde teilen sich 14,7 € gerecht. Wie viel bekommt jeder?','14,7 : 6 = 2,45 €.'],['Ein Paket wiegt 1,25 kg. Wie viel wiegen 12 Pakete?','1,25 · 12 = 15 kg.']];
+function renderWords(){wordProblems.innerHTML=words.map((w,i)=>`<div class="testline"><b>${i+1}. ${w[0]}</b><br><button class="secondary" onclick="toggle('w${i}')">Lösung anzeigen</button><div id="w${i}" class="solution">${w[1]}</div></div>`).join('')}
+const testA=['Berechne: 4,7 · 6','Berechne: 0,8 · 0,9','Berechne: 12,4 : 4','Berechne: 9,6 : 0,3','Setze das Komma richtig: 325 · 47 = 15275, also 3,25 · 4,7 = ?','Textaufgabe: 1 kg Bananen kostet 1,85 €. Was kosten 2,4 kg?'];
+const solA=['28,2','0,72','3,1','32','15,275','1,85 · 2,4 = 4,44 €'];
+const testB=['Berechne: 6,25 · 0,48','Berechne: 18,9 : 0,07','Berechne: 0,036 · 1000','Berechne: 72,5 : 100','Erkläre die Regel für 5,4 : 0,6.','Textaufgabe: 3,6 l Saft werden in 0,2-l-Gläser gefüllt. Wie viele Gläser?'];
+const solB=['3','270','36','0,725','Komma in beiden Zahlen eine Stelle nach rechts: 54 : 6 = 9.','3,6 : 0,2 = 18 Gläser'];
+function renderTest(id,t,s){document.getElementById(id).innerHTML=t.map((x,i)=>`<div class="testline"><b>${i+1}. ${x}</b><div class="small">Punkte: ${i<4?4:7}</div><button class="secondary" onclick="toggle('${id}${i}')">Lösung</button><div id="${id}${i}" class="solution">${s[i]}</div></div>`).join('')}
+function toggle(id){let e=document.getElementById(id);e.style.display=e.style.display==='block'?'none':'block'}
+function toggleAllSolutions(){document.querySelectorAll('.solution').forEach(e=>e.style.display=e.style.display==='block'?'none':'block')}
+function rndDec(){return (Math.floor(Math.random()*90)+10)/10}function fmt(n){return String(Math.round(n*1000)/1000).replace('.',',')}
+function generateTasks(type){let html='';for(let i=1;i<=10;i++){let a=rndDec(), b=rndDec();let op=type==='mix'?(Math.random()<.5?'mul':'div'):type;let text,ans;if(op==='mul'){text=`${fmt(a)} · ${fmt(b)}`;ans=fmt(a*b)}else{let result=Math.floor(Math.random()*12)+2;let divisor=(Math.floor(Math.random()*18)+2)/10;let dividend=result*divisor;text=`${fmt(dividend)} : ${fmt(divisor)}`;ans=fmt(result)}html+=`<div class="testline"><b>${i}. ${text} = ____</b><button class="secondary" onclick="toggle('g${i}')">Lösung</button><div id="g${i}" class="solution">${ans}</div></div>`}generated.innerHTML=html}
+document.querySelectorAll('nav button').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('nav button,.section').forEach(x=>x.classList.remove('active'));btn.classList.add('active');document.getElementById(btn.dataset.tab).classList.add('active')}));
+renderPractice();renderWords();renderTest('testA',testA,solA);renderTest('testB',testB,solB);generateTasks('mix');
+</script>
+</body>
+</html>
